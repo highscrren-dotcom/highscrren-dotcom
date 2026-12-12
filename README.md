@@ -1,10 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img alt="s1d ash — linux desktop &amp; audio, embedded can/hardware, self-hosted infra, rust cad" src="assets/header-light.svg" width="100%" />
-</picture>
+<img alt="s1d ash — /dev/s1dd1 amber CRT header" src="assets/header.svg" width="100%" />
 
-Building Linux desktop and USB/HID audio tools, embedded J1939 CAN-bus hardware controllers, and reproducible self-hosted gateways. Contributing to open-source parametric 3D CAD in Rust.
+Building Linux desktop and USB/HID audio tooling, embedded J1939 CAN-bus hardware controllers, and reproducible self-hosted gateways. Contributing to open-source parametric 3D CAD in Rust — mostly works locally.
 
 ### Selected Work
 
@@ -25,6 +21,6 @@ Building Linux desktop and USB/HID audio tools, embedded J1939 CAN-bus hardware 
 - **Hardware &amp; Embedded:** `C / C++` · `Arduino / ESP32` · `CAN / J1939` · `USB HID` · `Firmware RE`
 - **Backend &amp; Infra:** `FastAPI` · `TypeScript` · `Docker Compose` · `Proxmox` · `sing-box`
 
----
+<img alt="" src="assets/divider.svg" width="100%" />
 
-Reach me on [Telegram (@s1dd1)](https://t.me/s1dd1).
+`/dev/s1dd1` · [Telegram (@s1dd1)](https://t.me/s1dd1)
