@@ -1,6 +1,6 @@
 <img alt="s1d ash — /dev/s1dd1 amber CRT header" src="assets/header.svg" width="100%" />
 
-Building Linux desktop and USB/HID audio tooling, embedded J1939 CAN-bus hardware controllers, and reproducible self-hosted gateways. Contributing to open-source parametric 3D CAD in Rust — mostly works locally.
+Building Linux desktop and USB/HID audio tooling, embedded J1939 CAN-bus hardware controllers, and reproducible self-hosted gateways. Contributing to open-source parametric 3D CAD in Rust.
 
 ### Selected Work
 
