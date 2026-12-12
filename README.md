@@ -14,12 +14,10 @@ Building Linux desktop and USB/HID audio tools, embedded J1939 CAN-bus hardware 
 | [`OpenSC3`](https://github.com/highscrren-dotcom/OpenSC3) | Open Linux HID control panel &amp; CLI for the fifine AmpliGame SC3 USB audio mixer | `Python · Qt/QML · PipeWire · USB HID` |
 | [`Iveco-Cursor-13-Bosch-EDC7UC31`](https://github.com/highscrren-dotcom/Iveco-Cursor-13-Bosch-EDC7UC31) | Standalone J1939 CAN-bus bench RPM controller (VCM emulator) for Bosch EDC7UC31 ECUs | `C++ · Arduino · CAN J1939` |
 | [`outpost`](https://github.com/highscrren-dotcom/outpost) | Reproducible single-box home gateway &amp; micro-server on Debian + Docker Compose | `Shell · Docker · sing-box` |
-| [`news-service`](https://github.com/highscrren-dotcom/news-service) | Standalone FastAPI crypto-news collector with SQLite dedup journal &amp; Swagger UI | `Python · FastAPI · SQLite · Docker` |
 
 ### Open-Source Contributions
 
 - [`tangency-labs/solidcraft`](https://github.com/tangency-labs/solidcraft) *(Rust parametric 3D CAD)* — photographic lens filter threads ISO 1948 / JIS B 7111 ([#30013](https://github.com/tangency-labs/solidcraft/pull/30013)), sheet metal inside return flange corner closing ([#30546](https://github.com/tangency-labs/solidcraft/pull/30546)), thin-face mesh export fix ([#30875](https://github.com/tangency-labs/solidcraft/pull/30875))
-- [`backtest-kit/backtest-ollama-crontab`](https://github.com/backtest-kit/backtest-ollama-crontab) — retryable live parser rows on per-row failures ([#1](https://github.com/backtest-kit/backtest-ollama-crontab/pull/1))
 
 ### Stack
 
