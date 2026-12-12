@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="880" height="148" fill="none">
+  <rect x="1" y="1" width="878" height="146" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <text x="32" y="34" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.06em">highscrren-dotcom // s1d ash</text>
+  <text x="848" y="34" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.08em"><tspan fill="#7ee787" fill-opacity="0.85">/////////</tspan><tspan fill="#484f58">.....</tspan></text>
+  <text x="32" y="78" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="600">s1d ash</text>
+  <line x1="32" y1="98" x2="848" y2="98" stroke="#30363d" stroke-width="1" stroke-opacity="0.75" />
+  <text x="32" y="123" fill="#8b949e" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">linux desktop &amp; audio · embedded can/hardware · self-hosted infra · rust cad</text>
+</svg>
