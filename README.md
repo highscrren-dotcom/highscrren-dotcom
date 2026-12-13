@@ -17,9 +17,11 @@ Building Linux desktop and USB/HID audio tooling, embedded J1939 CAN-bus hardwar
 
 ### Stack
 
-- **Desktop &amp; Systems:** `Linux (CachyOS / Debian)` · `KDE Plasma / QML` · `PipeWire` · `Python` · `Rust`
-- **Hardware &amp; Embedded:** `C / C++` · `Arduino / ESP32` · `CAN / J1939` · `USB HID` · `Firmware RE`
-- **Backend &amp; Infra:** `FastAPI` · `TypeScript` · `Docker Compose` · `Proxmox` · `sing-box`
+- **Desktop &amp; Systems:** `Linux (CachyOS / Debian)` · `KDE Plasma / QML` · `PipeWire` · `Python (uv / ruff)` · `Rust`
+- **Hardware &amp; Embedded:** `C / C++` · `ESP32 / ESP-IDF` · `LVGL` · `CAN / J1939` · `USB HID` · `KiCad`
+- **Backend, Mobile &amp; Infra:** `FastAPI` · `PostgreSQL` · `HTMX` · `Flutter / Drift` · `Docker Compose` · `Proxmox` · `Caddy / AdGuard / restic` · `sing-box`
+
+Curated tools &amp; libraries: [Star Lists](https://github.com/highscrren-dotcom?tab=stars).
 
 <img alt="" src="assets/divider.svg" width="100%" />
 
